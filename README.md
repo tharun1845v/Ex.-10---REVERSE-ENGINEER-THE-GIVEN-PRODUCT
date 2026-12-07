@@ -1,6 +1,6 @@
-# Ex.   - REVERSE ENGINEER THE GIVEN PRODUCT
+# Ex.4 - REVERSE ENGINEER THE GIVEN PRODUCT
 
-### DATE: 
+### DATE: 06/12/2026
 
 ## AIM: 
 ### To reverse engineering the product and prototyping the same in 3D printer.
@@ -33,6 +33,7 @@
 ## Input:
 
 ### Output:
+<img width="1916" height="1020" alt="image" src="https://github.com/user-attachments/assets/422534d7-023a-4355-9f29-7de56aaddf78" />
 
 
 ### Name:
