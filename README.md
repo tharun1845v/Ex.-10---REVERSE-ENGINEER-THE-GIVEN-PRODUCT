@@ -36,8 +36,8 @@
 <img width="1916" height="1020" alt="image" src="https://github.com/user-attachments/assets/422534d7-023a-4355-9f29-7de56aaddf78" />
 
 
-### Name:
-### Register Number:
+### Name: THARUN R
+### Register Number: 26011534
 
 ## RESULT:
 ###   Thus the given product is reverse engineered and prototyped using 3D Printer.
